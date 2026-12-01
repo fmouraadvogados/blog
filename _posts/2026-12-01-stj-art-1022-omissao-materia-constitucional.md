@@ -4,7 +4,7 @@ titulo_busca: "Art. 1.022 do CPC e omissão constitucional: a linha do STJ"
 description: "O STJ não conhece de violação ao art. 1.022 do CPC por omissão constitucional. Por que a premissa falha e o que esperar do novo filtro de relevância."
 date: "2026-12-01"
 imagem: "/assets/img/capas/stj-art-1022-omissao-materia-constitucional.png"
-imagem_alt: "Capa do texto: a omissão sobre matéria constitucional e o recurso especial por violação ao art. 1.022 do CPC"
+imagem_alt: "Capa do texto: violação ao art. 1.022 do CPC por omissão sobre matéria constitucional"
 ---
 
 O recurso especial passa por muitos filtros até ser julgado no Superior Tribunal de Justiça (STJ), e um deles atinge a omissão do acórdão recorrido sobre matéria constitucional. Se o tribunal de origem deixa de examinar a questão constitucional mesmo depois dos embargos de declaração, o STJ não conhece da alegação de ofensa ao art. 1.022 do Código de Processo Civil (CPC), por entender que o exame caberia ao Supremo Tribunal Federal (STF), orientação que me parece errada.
